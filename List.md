@@ -5,12 +5,12 @@ Acronyms:
 
 ## PC
 
-| Game                           | File           | Issue Nr. |
-| ------------------------------ | -------------- | --------- |
-| Alien Breed                    | [CALIEN.BAS]   | `SE 68`   |
-| Risky Woods                    | [CRISKY.BAS]   | `SE 58`   |
-| Teenage Mutant Ninja Turtles 2 | [CTURT.BAS]    | `SE 50`   |
-| Wizkid 2                       | [SUPERWIZ.BAS] | `SE 57`   |
+| Game                           | File           | Author                   | Issue Nr. |
+| ------------------------------ | -------------- | ------------------------ | --------- |
+| Alien Breed                    | [CALIEN.BAS]   | Javier Sánchez Fransesch | `SE 68`   |
+| Risky Woods                    | [CRISKY.BAS]   | Pedro Jos Rodríguez      | `SE 58`   |
+| Teenage Mutant Ninja Turtles 2 | [CTURT.BAS]    | Javier Sánchez Fransesch | `SE 50`   |
+| Wizkid 2                       | [SUPERWIZ.BAS] | Pablo Fernández García   | `SE 57`   |
 
 [CALIEN.BAS]: ../blob/master/CALIEN.BAS
 [CRISKY.BAS]: ../blob/master/CRISKY.BAS
