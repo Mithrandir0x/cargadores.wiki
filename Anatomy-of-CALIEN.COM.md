@@ -1,6 +1,4 @@
 
-# Anatomy of `CALIEN.COM`
-
 ## Abstract
 
 `CALIEN.COM` is a cheat program for Alien Breed, an awesome (and for me, a bit
