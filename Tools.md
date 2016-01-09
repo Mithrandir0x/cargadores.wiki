@@ -21,6 +21,9 @@ version, but it's the one I am using for debugging cheat programs.
 ## CodeView
 
 Nice debugger created by David Norris. As previous tool, I'm not quite sure
-where did I got this from, but it's handy to see 
+where did I got this from, but it's pretty handy.
+
+It has a nicer interface to debug programs, and has all those neat things like
+watchers or the register window when stepping through a program. 
 
 [Mirror](https://dl.dropboxusercontent.com/u/9123154/cdn/cargadores/sw/CV.zip)
