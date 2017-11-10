@@ -1,5 +1,6 @@
 
 This page is dedicated to list all notes about cheat programs.
 
-* [[Notes about `CLUIGI2.BAS`|Notes CLUIGI2.BAS]]
-* [[Notes about `CRISKY.BAS`|Notes CRISKY.BAS]]
+* [Notes about `CLUIGI2.BAS`](Notes-CLUIGI2.BAS)
+* [Notes about `CRISKY.BAS`](Notes-CRISKY.BAS)
+
